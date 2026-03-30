@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Rute Angkot Medan</name>
+    <Placemark>
+      <name>Angkot 64 - Terminal Amplas ke Lapangan Merdeka</name>
+      <LineString>
+        <coordinates>
+          98.7142,3.5814,0
+          98.7100,3.5850,0
+          98.6980,3.5901,0
+          98.6850,3.5935,0
+          98.6722,3.5952,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

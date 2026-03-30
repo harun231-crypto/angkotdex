@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406538350771",
+    "project_id": "angkot-medan-3cbbf",
+    "storage_bucket": "angkot-medan-3cbbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406538350771:android:21ad4f1a9c15b8cdfb80c6",
+        "android_client_info": {
+          "package_name": "com.example.angkot_medan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoEd42vLeuXnyZ-t0L374BYNqD7uKPRuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
